@@ -1,0 +1,75 @@
+name: Update market pricing data
+
+on:
+  schedule:
+    # Monday 08:00 America/Toronto. Both UTC times are scheduled so the run
+    # happens at 8 AM in both EST (13:00 UTC) and EDT (12:00 UTC); the guard
+    # step below skips the run that does not match local time.
+    - cron: '0 12 * * 1'
+    - cron: '0 13 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pricing-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - name: Check local schedule time
+        id: guard
+        run: |
+          hour=$(TZ=America/Toronto date +%H)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$hour" != "08" ]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "Skipping: it is ${hour}:00 in Toronto."
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.guard.outputs.run == 'true'
+      - uses: actions/setup-node@v4
+        if: steps.guard.outputs.run == 'true'
+        with:
+          node-version: 24
+          cache: npm
+      - if: steps.guard.outputs.run == 'true'
+        run: npm ci
+      - name: Retrieve and process pricing sources
+        if: steps.guard.outputs.run == 'true'
+        run: npm run prices:update
+      - name: Validate pricing data and calculation tests
+        if: steps.guard.outputs.run == 'true'
+        run: |
+          npm run prices:validate
+          npm run test
+      - name: Commit validated changes
+        id: commit
+        if: steps.guard.outputs.run == 'true'
+        run: |
+          if git diff --quiet -- public/data; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No pricing data changes."
+          else
+            git config user.name "sitecost-pricing-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/data
+            git commit -m "chore(data): update market pricing data"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  deploy:
+    needs: update
+    if: needs.update.outputs.changed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml

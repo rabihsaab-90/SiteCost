@@ -1,0 +1,27 @@
+{
+  "base": "CAD",
+  "date": "2026-11-25",
+  "sourceName": "Bank of Canada daily exchange rates (Valet API)",
+  "sourceUrl": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/",
+  "retrievedAt": "2026-11-26T00:52:43.083Z",
+  "rates": {
+    "SAR": 0.3633,
+    "USD": 1.4219,
+    "EUR": 1.5591,
+    "GBP": 1.8619,
+    "AUD": 0.9388,
+    "NZD": 0.7784,
+    "JPY": 0.00894,
+    "INR": 0.01542,
+    "ZAR": 0.08069,
+    "SGD": 1.1014,
+    "CHF": 1.7121,
+    "CNY": 0.213,
+    "HKD": 0.1814,
+    "MXN": 0.07227,
+    "NOK": 0.1447,
+    "SEK": 0.1387,
+    "KRW": 0.001057,
+    "BRL": 0.2432
+  }
+}

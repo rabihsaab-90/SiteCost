@@ -1,0 +1,774 @@
+{
+  "country": "US",
+  "version": "2026.11.26-0052",
+  "generatedAt": "2026-11-26T00:52:52.921Z",
+  "currency": "USD",
+  "rates": [],
+  "indexes": [
+    {
+      "id": "us-ppi-aggregates",
+      "title": "PPI — Construction sand, gravel and crushed stone",
+      "sourceName": "US Bureau of Labor Statistics, series WPU1321",
+      "sourceUrl": "https://data.bls.gov/timeseries/WPU1321",
+      "geography": "United States",
+      "frequency": "monthly",
+      "basisNote": "Producer price index (base 1982 = 100 unless stated by BLS). Recent months are preliminary and subject to revision. Not a dollar price.",
+      "licence": "Public domain (US Government work) — https://www.bls.gov/opub/copyright-information.htm",
+      "relevantMaterials": [
+        "granular-a",
+        "granular-b",
+        "bedding"
+      ],
+      "points": [
+        {
+          "period": "2024-01-01",
+          "value": 483.259
+        },
+        {
+          "period": "2024-02-01",
+          "value": 484.347
+        },
+        {
+          "period": "2024-03-01",
+          "value": 486.019
+        },
+        {
+          "period": "2024-04-01",
+          "value": 487.973
+        },
+        {
+          "period": "2024-05-01",
+          "value": 489.005
+        },
+        {
+          "period": "2024-06-01",
+          "value": 489.514
+        },
+        {
+          "period": "2024-07-01",
+          "value": 493.173
+        },
+        {
+          "period": "2024-08-01",
+          "value": 497.818
+        },
+        {
+          "period": "2024-09-01",
+          "value": 498.699
+        },
+        {
+          "period": "2024-10-01",
+          "value": 499.677
+        },
+        {
+          "period": "2024-11-01",
+          "value": 499.723
+        },
+        {
+          "period": "2024-12-01",
+          "value": 500.486
+        },
+        {
+          "period": "2025-01-01",
+          "value": 520.421
+        },
+        {
+          "period": "2025-02-01",
+          "value": 523.539
+        },
+        {
+          "period": "2025-03-01",
+          "value": 522.392
+        },
+        {
+          "period": "2025-04-01",
+          "value": 523.875
+        },
+        {
+          "period": "2025-05-01",
+          "value": 525.464
+        },
+        {
+          "period": "2025-06-01",
+          "value": 527.801
+        },
+        {
+          "period": "2025-07-01",
+          "value": 529.105
+        },
+        {
+          "period": "2025-08-01",
+          "value": 529.295
+        },
+        {
+          "period": "2025-09-01",
+          "value": 529.585
+        },
+        {
+          "period": "2025-10-01",
+          "value": 530.068
+        },
+        {
+          "period": "2025-11-01",
+          "value": 529.741
+        },
+        {
+          "period": "2025-12-01",
+          "value": 530.813
+        },
+        {
+          "period": "2026-01-01",
+          "value": 549.742
+        },
+        {
+          "period": "2026-02-01",
+          "value": 551.283
+        },
+        {
+          "period": "2026-03-01",
+          "value": 551.917
+        },
+        {
+          "period": "2026-04-01",
+          "value": 552.735
+        },
+        {
+          "period": "2026-05-01",
+          "value": 555.136
+        },
+        {
+          "period": "2026-06-01",
+          "value": 559.197
+        },
+        {
+          "period": "2026-07-01",
+          "value": 561.911
+        },
+        {
+          "period": "2026-08-01",
+          "value": 562.137
+        },
+        {
+          "period": "2026-09-01",
+          "value": 562.98
+        },
+        {
+          "period": "2026-10-01",
+          "value": 562.372
+        }
+      ],
+      "retrievedAt": "2026-11-26T00:52:53.168Z"
+    },
+    {
+      "id": "us-ppi-asphalt",
+      "title": "PPI — Asphalt",
+      "sourceName": "US Bureau of Labor Statistics, series WPU058102",
+      "sourceUrl": "https://data.bls.gov/timeseries/WPU058102",
+      "geography": "United States",
+      "frequency": "monthly",
+      "basisNote": "Producer price index (base 1982 = 100 unless stated by BLS). Recent months are preliminary and subject to revision. Not a dollar price.",
+      "licence": "Public domain (US Government work) — https://www.bls.gov/opub/copyright-information.htm",
+      "relevantMaterials": [
+        "hma"
+      ],
+      "points": [
+        {
+          "period": "2024-01-01",
+          "value": 241.62
+        },
+        {
+          "period": "2024-02-01",
+          "value": 225.248
+        },
+        {
+          "period": "2024-03-01",
+          "value": 249.603
+        },
+        {
+          "period": "2024-04-01",
+          "value": 261.642
+        },
+        {
+          "period": "2024-05-01",
+          "value": 276.081
+        },
+        {
+          "period": "2024-06-01",
+          "value": 278.418
+        },
+        {
+          "period": "2024-07-01",
+          "value": 279.628
+        },
+        {
+          "period": "2024-08-01",
+          "value": 267.598
+        },
+        {
+          "period": "2024-09-01",
+          "value": 216.803
+        },
+        {
+          "period": "2024-10-01",
+          "value": 216.893
+        },
+        {
+          "period": "2024-11-01",
+          "value": 228.612
+        },
+        {
+          "period": "2024-12-01",
+          "value": 235.53
+        },
+        {
+          "period": "2025-01-01",
+          "value": 251.72
+        },
+        {
+          "period": "2025-02-01",
+          "value": 248.99
+        },
+        {
+          "period": "2025-03-01",
+          "value": 240.792
+        },
+        {
+          "period": "2025-04-01",
+          "value": 252.459
+        },
+        {
+          "period": "2025-05-01",
+          "value": 247.129
+        },
+        {
+          "period": "2025-06-01",
+          "value": 244.946
+        },
+        {
+          "period": "2025-07-01",
+          "value": 248.047
+        },
+        {
+          "period": "2025-08-01",
+          "value": 253.772
+        },
+        {
+          "period": "2025-09-01",
+          "value": 248.864
+        },
+        {
+          "period": "2025-10-01",
+          "value": 237.526
+        },
+        {
+          "period": "2025-11-01",
+          "value": 229.019
+        },
+        {
+          "period": "2025-12-01",
+          "value": 224.595
+        },
+        {
+          "period": "2026-01-01",
+          "value": 220.815
+        },
+        {
+          "period": "2026-02-01",
+          "value": 210.203
+        },
+        {
+          "period": "2026-03-01",
+          "value": 212.439
+        },
+        {
+          "period": "2026-04-01",
+          "value": 282.236
+        },
+        {
+          "period": "2026-05-01",
+          "value": 272.296
+        },
+        {
+          "period": "2026-06-01",
+          "value": 325.428
+        },
+        {
+          "period": "2026-07-01",
+          "value": 326.639
+        },
+        {
+          "period": "2026-08-01",
+          "value": 298.716
+        },
+        {
+          "period": "2026-09-01",
+          "value": 291.363
+        },
+        {
+          "period": "2026-10-01",
+          "value": 264.887
+        }
+      ],
+      "retrievedAt": "2026-11-26T00:52:53.168Z"
+    },
+    {
+      "id": "us-ppi-paving-mixtures",
+      "title": "PPI — Paving mixtures and blocks",
+      "sourceName": "US Bureau of Labor Statistics, series WPU1394",
+      "sourceUrl": "https://data.bls.gov/timeseries/WPU1394",
+      "geography": "United States",
+      "frequency": "monthly",
+      "basisNote": "Producer price index (base 1982 = 100 unless stated by BLS). Recent months are preliminary and subject to revision. Not a dollar price.",
+      "licence": "Public domain (US Government work) — https://www.bls.gov/opub/copyright-information.htm",
+      "relevantMaterials": [
+        "hma"
+      ],
+      "points": [
+        {
+          "period": "2024-01-01",
+          "value": 421.822
+        },
+        {
+          "period": "2024-02-01",
+          "value": 422.545
+        },
+        {
+          "period": "2024-03-01",
+          "value": 421.511
+        },
+        {
+          "period": "2024-04-01",
+          "value": 401.704
+        },
+        {
+          "period": "2024-05-01",
+          "value": 397.219
+        },
+        {
+          "period": "2024-06-01",
+          "value": 399.632
+        },
+        {
+          "period": "2024-07-01",
+          "value": 402.735
+        },
+        {
+          "period": "2024-08-01",
+          "value": 402.345
+        },
+        {
+          "period": "2024-09-01",
+          "value": 399.892
+        },
+        {
+          "period": "2024-10-01",
+          "value": 399.422
+        },
+        {
+          "period": "2024-11-01",
+          "value": 397.656
+        },
+        {
+          "period": "2024-12-01",
+          "value": 398.938
+        },
+        {
+          "period": "2025-01-01",
+          "value": 447.779
+        },
+        {
+          "period": "2025-02-01",
+          "value": 449.759
+        },
+        {
+          "period": "2025-03-01",
+          "value": 450.652
+        },
+        {
+          "period": "2025-04-01",
+          "value": 410.89
+        },
+        {
+          "period": "2025-05-01",
+          "value": 402.939
+        },
+        {
+          "period": "2025-06-01",
+          "value": 403.724
+        },
+        {
+          "period": "2025-07-01",
+          "value": 404.421
+        },
+        {
+          "period": "2025-08-01",
+          "value": 404.152
+        },
+        {
+          "period": "2025-09-01",
+          "value": 403.862
+        },
+        {
+          "period": "2025-10-01",
+          "value": 407.766
+        },
+        {
+          "period": "2025-11-01",
+          "value": 408.121
+        },
+        {
+          "period": "2025-12-01",
+          "value": 410.713
+        },
+        {
+          "period": "2026-01-01",
+          "value": 436.118
+        },
+        {
+          "period": "2026-02-01",
+          "value": 435.829
+        },
+        {
+          "period": "2026-03-01",
+          "value": 435.275
+        },
+        {
+          "period": "2026-04-01",
+          "value": 411.899
+        },
+        {
+          "period": "2026-05-01",
+          "value": 425.971
+        },
+        {
+          "period": "2026-06-01",
+          "value": 429.378
+        },
+        {
+          "period": "2026-07-01",
+          "value": 435.184
+        },
+        {
+          "period": "2026-08-01",
+          "value": 436.179
+        },
+        {
+          "period": "2026-09-01",
+          "value": 436.335
+        },
+        {
+          "period": "2026-10-01",
+          "value": 439.651
+        }
+      ],
+      "retrievedAt": "2026-11-26T00:52:53.168Z"
+    },
+    {
+      "id": "us-ppi-ready-mix",
+      "title": "PPI — Ready-mix concrete",
+      "sourceName": "US Bureau of Labor Statistics, series WPU1333",
+      "sourceUrl": "https://data.bls.gov/timeseries/WPU1333",
+      "geography": "United States",
+      "frequency": "monthly",
+      "basisNote": "Producer price index (base 1982 = 100 unless stated by BLS). Recent months are preliminary and subject to revision. Not a dollar price.",
+      "licence": "Public domain (US Government work) — https://www.bls.gov/opub/copyright-information.htm",
+      "relevantMaterials": [
+        "concrete"
+      ],
+      "points": [
+        {
+          "period": "2024-01-01",
+          "value": 376.419
+        },
+        {
+          "period": "2024-02-01",
+          "value": 380.37
+        },
+        {
+          "period": "2024-03-01",
+          "value": 386.077
+        },
+        {
+          "period": "2024-04-01",
+          "value": 383.503
+        },
+        {
+          "period": "2024-05-01",
+          "value": 384.181
+        },
+        {
+          "period": "2024-06-01",
+          "value": 382.036
+        },
+        {
+          "period": "2024-07-01",
+          "value": 383.55
+        },
+        {
+          "period": "2024-08-01",
+          "value": 386.394
+        },
+        {
+          "period": "2024-09-01",
+          "value": 384.917
+        },
+        {
+          "period": "2024-10-01",
+          "value": 385.351
+        },
+        {
+          "period": "2024-11-01",
+          "value": 387.459
+        },
+        {
+          "period": "2024-12-01",
+          "value": 385.931
+        },
+        {
+          "period": "2025-01-01",
+          "value": 390.311
+        },
+        {
+          "period": "2025-02-01",
+          "value": 389.524
+        },
+        {
+          "period": "2025-03-01",
+          "value": 388.511
+        },
+        {
+          "period": "2025-04-01",
+          "value": 386.098
+        },
+        {
+          "period": "2025-05-01",
+          "value": 387.457
+        },
+        {
+          "period": "2025-06-01",
+          "value": 387.394
+        },
+        {
+          "period": "2025-07-01",
+          "value": 385.993
+        },
+        {
+          "period": "2025-08-01",
+          "value": 386.359
+        },
+        {
+          "period": "2025-09-01",
+          "value": 386.267
+        },
+        {
+          "period": "2025-10-01",
+          "value": 385.591
+        },
+        {
+          "period": "2025-11-01",
+          "value": 383.902
+        },
+        {
+          "period": "2025-12-01",
+          "value": 386.202
+        },
+        {
+          "period": "2026-01-01",
+          "value": 390.209
+        },
+        {
+          "period": "2026-02-01",
+          "value": 390.077
+        },
+        {
+          "period": "2026-03-01",
+          "value": 390.985
+        },
+        {
+          "period": "2026-04-01",
+          "value": 392.891
+        },
+        {
+          "period": "2026-05-01",
+          "value": 394.112
+        },
+        {
+          "period": "2026-06-01",
+          "value": 395.954
+        },
+        {
+          "period": "2026-07-01",
+          "value": 394.942
+        },
+        {
+          "period": "2026-08-01",
+          "value": 395.309
+        },
+        {
+          "period": "2026-09-01",
+          "value": 395.309
+        },
+        {
+          "period": "2026-10-01",
+          "value": 394.843
+        }
+      ],
+      "retrievedAt": "2026-11-26T00:52:53.168Z"
+    },
+    {
+      "id": "us-ppi-steel-mill",
+      "title": "PPI — Steel mill products",
+      "sourceName": "US Bureau of Labor Statistics, series WPU1017",
+      "sourceUrl": "https://data.bls.gov/timeseries/WPU1017",
+      "geography": "United States",
+      "frequency": "monthly",
+      "basisNote": "Producer price index (base 1982 = 100 unless stated by BLS). Recent months are preliminary and subject to revision. Not a dollar price.",
+      "licence": "Public domain (US Government work) — https://www.bls.gov/opub/copyright-information.htm",
+      "relevantMaterials": [
+        "rebar"
+      ],
+      "points": [
+        {
+          "period": "2024-01-01",
+          "value": 321.392
+        },
+        {
+          "period": "2024-02-01",
+          "value": 332.52
+        },
+        {
+          "period": "2024-03-01",
+          "value": 305.677
+        },
+        {
+          "period": "2024-04-01",
+          "value": 297.573
+        },
+        {
+          "period": "2024-05-01",
+          "value": 298.564
+        },
+        {
+          "period": "2024-06-01",
+          "value": 293.269
+        },
+        {
+          "period": "2024-07-01",
+          "value": 283.09
+        },
+        {
+          "period": "2024-08-01",
+          "value": 275.28
+        },
+        {
+          "period": "2024-09-01",
+          "value": 270.97
+        },
+        {
+          "period": "2024-10-01",
+          "value": 273.422
+        },
+        {
+          "period": "2024-11-01",
+          "value": 278.339
+        },
+        {
+          "period": "2024-12-01",
+          "value": 266.511
+        },
+        {
+          "period": "2025-01-01",
+          "value": 261.563
+        },
+        {
+          "period": "2025-02-01",
+          "value": 268.865
+        },
+        {
+          "period": "2025-03-01",
+          "value": 287.362
+        },
+        {
+          "period": "2025-04-01",
+          "value": 303.829
+        },
+        {
+          "period": "2025-05-01",
+          "value": 326.743
+        },
+        {
+          "period": "2025-06-01",
+          "value": 309.231
+        },
+        {
+          "period": "2025-07-01",
+          "value": 305.538
+        },
+        {
+          "period": "2025-08-01",
+          "value": 308.772
+        },
+        {
+          "period": "2025-09-01",
+          "value": 304.579
+        },
+        {
+          "period": "2025-10-01",
+          "value": 300.665
+        },
+        {
+          "period": "2025-11-01",
+          "value": 291.556
+        },
+        {
+          "period": "2025-12-01",
+          "value": 312.41
+        },
+        {
+          "period": "2026-01-01",
+          "value": 315.369
+        },
+        {
+          "period": "2026-02-01",
+          "value": 325.105
+        },
+        {
+          "period": "2026-03-01",
+          "value": 331.357
+        },
+        {
+          "period": "2026-04-01",
+          "value": 341.57
+        },
+        {
+          "period": "2026-05-01",
+          "value": 349.997
+        },
+        {
+          "period": "2026-06-01",
+          "value": 359.945
+        },
+        {
+          "period": "2026-07-01",
+          "value": 374.679
+        },
+        {
+          "period": "2026-08-01",
+          "value": 381.212
+        },
+        {
+          "period": "2026-09-01",
+          "value": 389.05
+        },
+        {
+          "period": "2026-10-01",
+          "value": 399.645
+        }
+      ],
+      "retrievedAt": "2026-11-26T00:52:53.168Z"
+    }
+  ],
+  "notes": [
+    "No US unit-rate observations are bundled. Enter local rates; BLS indexes describe national price movement only."
+  ]
+}

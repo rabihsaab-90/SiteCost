@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2026.11.26-0052",
+  "generatedAt": "2026-11-26T00:52:52.921Z",
+  "lastAttemptedAt": "2026-11-26T00:52:52.921Z",
+  "lastSuccessfulAt": "2026-11-26T00:52:52.921Z",
+  "countries": {
+    "US": {
+      "file": "countries/US/rates.json",
+      "coverage": "index-supported",
+      "verifiedObservationCount": 0,
+      "illustrativeRateCount": 0,
+      "indexSeriesCount": 5,
+      "latestObservationDate": null,
+      "latestIndexPeriod": "2026-10-01"
+    },
+    "CA": {
+      "file": "countries/CA/rates.json",
+      "coverage": "index-supported",
+      "verifiedObservationCount": 0,
+      "illustrativeRateCount": 14,
+      "indexSeriesCount": 9,
+      "latestObservationDate": null,
+      "latestIndexPeriod": "2026-10-01"
+    }
+  },
+  "sources": [
+    {
+      "id": "statcan-ippi",
+      "organization": "Statistics Canada",
+      "country": "CA",
+      "coverage": "Canada",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810026601",
+      "accessMethod": "Web Data Service JSON API",
+      "categories": [
+        "concrete",
+        "asphalt",
+        "steel",
+        "concrete products"
+      ],
+      "dataType": "price-index",
+      "frequency": "Monthly",
+      "licence": "Statistics Canada Open Licence",
+      "lastAttempted": "2026-11-26T00:52:52.921Z",
+      "lastSuccessful": "2026-11-26T00:52:52.921Z",
+      "status": "active"
+    },
+    {
+      "id": "statcan-bcpi",
+      "organization": "Statistics Canada",
+      "country": "CA",
+      "coverage": "Toronto and Ontario",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810028901",
+      "accessMethod": "Web Data Service JSON API",
+      "categories": [
+        "concrete division",
+        "earthwork",
+        "utilities",
+        "exterior improvements"
+      ],
+      "dataType": "price-index",
+      "frequency": "Quarterly",
+      "licence": "Statistics Canada Open Licence",
+      "lastAttempted": "2026-11-26T00:52:52.921Z",
+      "lastSuccessful": "2026-11-26T00:52:52.921Z",
+      "status": "active"
+    },
+    {
+      "id": "boc-fx",
+      "organization": "Bank of Canada",
+      "country": "CA",
+      "coverage": "International currencies vs CAD",
+      "url": "https://www.bankofcanada.ca/valet/docs",
+      "accessMethod": "Valet JSON API",
+      "categories": [
+        "exchange rates"
+      ],
+      "dataType": "exchange-rate",
+      "frequency": "Daily (business days)",
+      "licence": "Bank of Canada terms of use (attribution)",
+      "lastAttempted": "2026-11-26T00:52:52.921Z",
+      "lastSuccessful": "2026-11-26T00:52:52.921Z",
+      "status": "active"
+    },
+    {
+      "id": "ecb-fx",
+      "organization": "European Central Bank",
+      "country": "EU",
+      "coverage": "EUR reference rates",
+      "url": "https://data.ecb.europa.eu/",
+      "accessMethod": "ECB Data Portal API",
+      "categories": [
+        "exchange rates (cross-check)"
+      ],
+      "dataType": "exchange-rate",
+      "frequency": "Daily (TARGET days)",
+      "licence": "ECB data reuse policy (attribution)",
+      "lastAttempted": "2026-11-26T00:52:52.921Z",
+      "lastSuccessful": "2026-11-26T00:52:52.921Z",
+      "status": "active",
+      "message": "EUR/CAD cross-check difference 0.00% (ECB 2026-11-25)"
+    },
+    {
+      "id": "bls-ppi",
+      "organization": "US Bureau of Labor Statistics",
+      "country": "US",
+      "coverage": "United States",
+      "url": "https://www.bls.gov/ppi/",
+      "accessMethod": "Public Data API v1 (no key)",
+      "categories": [
+        "ready-mix concrete",
+        "aggregates",
+        "steel mill products",
+        "paving mixtures",
+        "asphalt"
+      ],
+      "dataType": "price-index",
+      "frequency": "Monthly",
+      "licence": "Public domain",
+      "lastAttempted": "2026-11-26T00:52:52.921Z",
+      "lastSuccessful": "2026-11-26T00:52:52.921Z",
+      "status": "active"
+    },
+    {
+      "id": "curated-observations",
+      "organization": "SiteCost maintainers",
+      "country": "CA",
+      "coverage": "Manually curated public tender and supplier observations",
+      "url": "https://github.com/",
+      "accessMethod": "Reviewed JSON files in data-sources/observations",
+      "categories": [
+        "unit prices"
+      ],
+      "dataType": "unit-price",
+      "frequency": "Irregular",
+      "licence": "Per observation",
+      "lastAttempted": "2026-11-26T00:52:52.921Z",
+      "lastSuccessful": null,
+      "status": "requires-manual-review",
+      "message": "No curated observations yet"
+    }
+  ]
+}
