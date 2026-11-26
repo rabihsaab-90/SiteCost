@@ -10,4 +10,4 @@
 - No source-backed unit-price observations yet; all unit rates are illustrative.
 - Index integrations exist only for Canada and the United States.
 - Tax profiles are general rates and are unverified for construction.
-- Not yet a git repository and not deployed.
+- Released as v1.0.0 (2026-11-25): https://rabihsaab-90.github.io/SiteCost/ — GitHub Pages deploy and weekly pricing workflow both verified on GitHub.
