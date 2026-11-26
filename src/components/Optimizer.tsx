@@ -128,7 +128,7 @@ export function Optimizer({ project, resultA, onProject, datasetVersion, currenc
       <div className="mt-4 rounded-lg border border-line px-3">
         <Disclosure title="Engineering constraints and locked parameters" badge={<Badge>{Object.values(project.constraints.inputs).filter((c) => c.locked || c.min).length + project.constraints.lockedRates.length + Number(project.constraints.lockPipeMaterial)}</Badge>}>
           <p className="mb-2 text-xs text-muted">Locked parameters and mandatory minimums are hard constraints the optimizer cannot violate.</p>
-          <div className="overflow-x-auto">
+          <div className="relative overflow-x-auto">
             <table className="w-full min-w-[460px] text-xs">
               <thead>
                 <tr className="border-b border-line text-left text-muted"><th className="py-1">Input</th><th>Current</th><th>Lock</th><th>Mandatory minimum (SI)</th></tr>

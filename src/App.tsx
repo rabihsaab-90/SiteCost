@@ -121,7 +121,7 @@ export default function App() {
 
   return (
     <>
-      <div className="min-h-screen pb-20 lg:pb-0 print:hidden">
+      <div className="min-h-screen pb-20 xl:pb-0 print:hidden">
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-card focus:px-3 focus:py-2">
           Skip to estimate
         </a>
@@ -194,7 +194,7 @@ export default function App() {
             </div>
           )}
 
-          <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:grid-cols-[minmax(280px,340px)_minmax(0,1fr)_minmax(290px,340px)]">
+          <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] xl:grid-cols-[minmax(280px,340px)_minmax(0,1fr)_minmax(290px,340px)]">
             <div className="space-y-4">
               <ProjectInputs scenario={scenario} onChange={onScenario} errors={result.errors} system={project.units} scenarioLabel={editingKey === 'B' ? 'Scenario B' : 'Scenario A'} />
               <MarketPanel project={project} scenario={scenario} onScenario={onScenario} onProject={update} data={data} marketLocked={editingKey === 'B' && project.ve.mode === 'design'} onCreateRegional={createRegional} prefix={prefix} />
@@ -221,8 +221,8 @@ export default function App() {
               <MarketPricing project={project} scenario={scenario} result={result} data={data} onScenario={onScenario} onProject={update} sourceRateId={sourceRateId} onCloseSource={() => setSourceRateId(null)} />
             </div>
 
-            <aside id="summary" className="space-y-4 md:col-span-2 lg:col-span-1" aria-label="Estimate summary">
-              <div className="space-y-4 lg:sticky lg:top-4">
+            <aside id="summary" className="space-y-4 md:col-span-2 xl:col-span-1" aria-label="Estimate summary">
+              <div className="space-y-4 xl:sticky xl:top-4">
                 <BidSummary result={result} lastValid={editingKey === 'B' ? lastValidB : lastValidA} currency={scenario.market.currency} system={project.units} title={B ? `Bid Summary — ${scenario.name}` : 'Bid Summary'} />
                 <CostChart result={result} currency={scenario.market.currency} />
               </div>
@@ -264,7 +264,7 @@ export default function App() {
           </footer>
         </main>
 
-        <div className="fixed inset-x-0 bottom-0 z-20 border-t border-line bg-card/95 px-4 py-2 backdrop-blur lg:hidden">
+        <div className="fixed inset-x-0 bottom-0 z-20 border-t border-line bg-card/95 px-4 py-2 backdrop-blur xl:hidden">
           <a href="#summary" className="flex items-center justify-between gap-3">
             <span className="text-xs text-muted">{result.totals ? 'Total estimated budget' : 'Estimate incomplete'}</span>
             <span className="num text-base font-semibold text-sage">{result.totals ? formatMoney(result.totals.total, scenario.market.currency) : '—'}</span>

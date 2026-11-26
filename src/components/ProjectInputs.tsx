@@ -51,7 +51,7 @@ export function ProjectInputs({ scenario, onChange, errors, system, scenarioLabe
             {group.id === 'materials' && (
               <p className="mb-3 text-xs text-muted">Illustrative estimating assumptions, not specifications. Values vary with mix design, supplier, moisture and compaction.</p>
             )}
-            <div className="grid grid-cols-1 gap-3 min-[420px]:grid-cols-2 lg:grid-cols-1 2xl:grid-cols-2">
+            <div className="grid grid-cols-1 gap-3 min-[420px]:grid-cols-2 xl:grid-cols-1 2xl:grid-cols-2">
               {inputs.map((def) => (
                 <NumberField
                   key={def.id}

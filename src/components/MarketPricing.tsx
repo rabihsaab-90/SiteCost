@@ -174,7 +174,7 @@ export function MarketPricing({ project, scenario, result, data, onScenario, onP
           {changes.length === 0 ? (
             <Notice tone="info">The new dataset ({manifestVersion}) does not change any unit rate used by this estimate. Index or coverage information may have been updated.</Notice>
           ) : (
-            <div className="overflow-x-auto">
+            <div className="relative overflow-x-auto">
               <table className="w-full min-w-[520px] text-xs">
                 <thead>
                   <tr className="border-b border-line text-left text-muted">
@@ -326,7 +326,7 @@ function MarketCoverage({ data }: { data: MarketData }) {
       <Checkbox label="Show global market coverage and data sources" checked={open} onChange={setOpen} />
       {open && (
         <div className="mt-2 space-y-3 text-xs">
-          <div className="overflow-x-auto">
+          <div className="relative overflow-x-auto">
             <table className="w-full min-w-[480px]">
               <caption className="sr-only">Market coverage by country</caption>
               <thead>

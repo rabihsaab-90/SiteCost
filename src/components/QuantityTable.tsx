@@ -233,7 +233,7 @@ export function QuantityTable({ scenario, result, onChange, system, pricingLocke
         </div>
       </div>
       <p className="mb-3 text-xs text-muted">{UNIT_RATE_NOTE} Rates exclude tax.</p>
-      <div className="-mx-4 overflow-x-auto px-4">
+      <div className="-mx-4 relative overflow-x-auto px-4">
         <table className="w-full min-w-[640px] border-collapse text-sm">
           <caption className="sr-only">Schedule of prices with quantities, unit rates and amounts</caption>
           <thead>

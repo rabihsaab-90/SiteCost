@@ -140,7 +140,7 @@ export function ValueEngineering({ project, resultA, resultB, onProject, fx }: P
 
       {!resultB.valid && <div className="mt-3"><Notice tone="error">Scenario B has invalid inputs. Switch to “Editing: Scenario B” to fix them.</Notice></div>}
 
-      <div className="mt-4 overflow-x-auto">
+      <div className="mt-4 relative overflow-x-auto">
         <table className="w-full min-w-[520px] text-sm">
           <caption className="sr-only">Side-by-side scenario comparison</caption>
           <thead>
@@ -195,7 +195,7 @@ export function ValueEngineering({ project, resultA, resultB, onProject, fx }: P
       )}
 
       {sameCurrency && diffs.some((d) => d.difference !== 0 || d.changes.length) && (
-        <div className="mt-4 overflow-x-auto">
+        <div className="mt-4 relative overflow-x-auto">
           <h3 className="mb-1 text-sm font-semibold">Line-item cost differences</h3>
           <table className="w-full min-w-[560px] text-xs">
             <thead>
