@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "datasetVersion": "2026.12.07-1310",
-  "generatedAt": "2026-12-07T13:10:31.264Z",
-  "lastAttemptedAt": "2026-12-07T13:10:31.264Z",
-  "lastSuccessfulAt": "2026-12-07T13:10:31.264Z",
+  "datasetVersion": "2026.12.14-1350",
+  "generatedAt": "2026-12-14T13:50:48.630Z",
+  "lastAttemptedAt": "2026-12-14T13:50:48.630Z",
+  "lastSuccessfulAt": "2026-12-14T13:50:48.630Z",
   "countries": {
     "US": {
       "file": "countries/US/rates.json",
@@ -41,8 +41,8 @@
       "dataType": "price-index",
       "frequency": "Monthly",
       "licence": "Statistics Canada Open Licence",
-      "lastAttempted": "2026-12-07T13:10:31.264Z",
-      "lastSuccessful": "2026-12-07T13:10:31.264Z",
+      "lastAttempted": "2026-12-14T13:50:48.630Z",
+      "lastSuccessful": "2026-12-14T13:50:48.630Z",
       "status": "active"
     },
     {
@@ -61,8 +61,8 @@
       "dataType": "price-index",
       "frequency": "Quarterly",
       "licence": "Statistics Canada Open Licence",
-      "lastAttempted": "2026-12-07T13:10:31.264Z",
-      "lastSuccessful": "2026-12-07T13:10:31.264Z",
+      "lastAttempted": "2026-12-14T13:50:48.630Z",
+      "lastSuccessful": "2026-12-14T13:50:48.630Z",
       "status": "active"
     },
     {
@@ -78,8 +78,8 @@
       "dataType": "exchange-rate",
       "frequency": "Daily (business days)",
       "licence": "Bank of Canada terms of use (attribution)",
-      "lastAttempted": "2026-12-07T13:10:31.264Z",
-      "lastSuccessful": "2026-12-07T13:10:31.264Z",
+      "lastAttempted": "2026-12-14T13:50:48.630Z",
+      "lastSuccessful": "2026-12-14T13:50:48.630Z",
       "status": "active"
     },
     {
@@ -95,10 +95,10 @@
       "dataType": "exchange-rate",
       "frequency": "Daily (TARGET days)",
       "licence": "ECB data reuse policy (attribution)",
-      "lastAttempted": "2026-12-07T13:10:31.264Z",
-      "lastSuccessful": "2026-12-07T13:10:31.264Z",
+      "lastAttempted": "2026-12-14T13:50:48.630Z",
+      "lastSuccessful": "2026-12-14T13:50:48.630Z",
       "status": "active",
-      "message": "EUR/CAD cross-check difference 0.10% (ECB 2026-12-04)"
+      "message": "EUR/CAD cross-check difference 0.12% (ECB 2026-12-11)"
     },
     {
       "id": "bls-ppi",
@@ -117,8 +117,8 @@
       "dataType": "price-index",
       "frequency": "Monthly",
       "licence": "Public domain",
-      "lastAttempted": "2026-12-07T13:10:31.264Z",
-      "lastSuccessful": "2026-12-07T13:10:31.264Z",
+      "lastAttempted": "2026-12-14T13:50:48.630Z",
+      "lastSuccessful": "2026-12-14T13:50:48.630Z",
       "status": "active"
     },
     {
@@ -134,7 +134,7 @@
       "dataType": "unit-price",
       "frequency": "Irregular",
       "licence": "Per observation",
-      "lastAttempted": "2026-12-07T13:10:31.264Z",
+      "lastAttempted": "2026-12-14T13:50:48.630Z",
       "lastSuccessful": null,
       "status": "requires-manual-review",
       "message": "No curated observations yet"
